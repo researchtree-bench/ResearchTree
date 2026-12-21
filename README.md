@@ -221,20 +221,20 @@ from them, not the papers' text.
 ```bibtex
 @article{zhang2026researchtree,
   title   = {ResearchTree: Measuring the Research Horizon of Language Models},
-  author  = {Zhang, Zechen and Ding, Yikun and Wang, Junkai and Dersy, Aur{\'e}lien and Akimoto, Takuma and Apers, Fien and Azgor, Sk Ruhul and Crisanti, Andrea and Ertugrul, Emine and Hong, Zhen-Mu and Koide, Tomoi and Lanzinger, Matthias and Li, Yao and Nieto Garc{\'i}a, Juan Miguel and Paoluzzi, Matteo and Sandev, Trifce and Tu, Zhanchun and Vinciguerra, Antoine and Wei, Pengcheng and Wu, Kewen and Ye, Yilin and Zheng, Xin and Zhong, Yan and Zhou, Hong and Wang, Dianzhuo and Schwartz, Matthew D.},
+  author  = {Zhang, Zechen and Ding, Yikun and Wang, Junkai and Hong, Junyuan and Dersy, Aur{\'e}lien and Akimoto, Takuma and Apers, Fien and Azgor, Sk Ruhul and Crisanti, Andrea and Ertugrul, Emine and Hong, Zhen-Mu and Koide, Tomoi and Lanzinger, Matthias and Li, Yao and Nieto Garc{\'i}a, Juan Miguel and Paoluzzi, Matteo and Sandev, Trifce and Tu, Zhanchun and Vinciguerra, Antoine and Wei, Pengcheng and Wu, Kewen and Ye, Yilin and Zheng, Xin and Zhong, Yan and Zhou, Hong and Wang, Dianzhuo and Schwartz, Matthew D.},
   journal = {arXiv preprint arXiv:XXXX.XXXXX},
   year    = {2026},
   url     = {https://researchtree.online}
 }
 ```
 
-Core team: Zechen Zhang, Yikun Ding, Junkai Wang, Aurélien Dersy, Dianzhuo (John) Wang and Matthew D. Schwartz. The
+Core team and advisors: Zechen Zhang, Yikun Ding, Junkai Wang, Junyuan Hong, Aurélien Dersy, Dianzhuo Wang and Matthew D. Schwartz. The
 twenty source-paper authors listed between them audited the trees and reference solutions of their own papers and graded
 blinded model answers.
 
 ## License and contact
 
 Code and data are released under the [Apache License 2.0](LICENSE). Corresponding authors: Zechen Zhang
-(zechen_zhang@g.harvard.edu), Dianzhuo (John) Wang (johnwang@g.harvard.edu) and Matthew D. Schwartz
+(zechen_zhang@g.harvard.edu), Dianzhuo Wang (johnwang@g.harvard.edu) and Matthew D. Schwartz
 (schwartz@g.harvard.edu). To propose a paper, contribute a tree or submit a model, see [CONTRIBUTING.md](CONTRIBUTING.md)
 and [researchtree.online](https://researchtree.online).

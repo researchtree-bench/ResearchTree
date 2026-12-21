@@ -12,6 +12,8 @@ authors:
     given-names: Yikun
   - family-names: Wang
     given-names: Junkai
+  - family-names: Hong
+    given-names: Junyuan
   - family-names: Dersy
     given-names: Aurélien
   - family-names: Akimoto
@@ -71,6 +73,8 @@ preferred-citation:
       given-names: Yikun
     - family-names: Wang
       given-names: Junkai
+    - family-names: Hong
+      given-names: Junyuan
     - family-names: Dersy
       given-names: Aurélien
     - family-names: Akimoto
