@@ -1,0 +1,259 @@
+figure,panel,item,quantity,value,lo95,hi95,n,drawn
+fig_experts,a,A1,fav,21,,,22,1
+fig_experts,a,A1,int,1,,,22,1
+fig_experts,a,A1,unf,0,,,22,1
+fig_experts,a,A1,cant,0,,,22,1
+fig_experts,a,A1,favourable share of all answers,0.9545,,,22,1
+fig_experts,a,A2,fav,17,,,22,1
+fig_experts,a,A2,int,5,,,22,1
+fig_experts,a,A2,unf,0,,,22,1
+fig_experts,a,A2,cant,0,,,22,1
+fig_experts,a,A2,favourable share of all answers,0.7727,,,22,1
+fig_experts,a,A3,fav,12,,,22,1
+fig_experts,a,A3,int,3,,,22,1
+fig_experts,a,A3,unf,7,,,22,1
+fig_experts,a,A3,cant,0,,,22,1
+fig_experts,a,A3,favourable share of all answers,0.5455,,,22,1
+fig_experts,a,N1,fav,672,,,767,1
+fig_experts,a,N1,int,55,,,767,1
+fig_experts,a,N1,unf,14,,,767,1
+fig_experts,a,N1,cant,26,,,767,1
+fig_experts,a,N1,favourable share of all answers,0.8761,,,767,1
+fig_experts,a,D1,fav,206,,,243,1
+fig_experts,a,D1,int,33,,,243,1
+fig_experts,a,D1,unf,4,,,243,1
+fig_experts,a,D1,cant,0,,,243,1
+fig_experts,a,D1,favourable share of all answers,0.8477,,,243,1
+fig_experts,a,D2,fav,188,,,243,1
+fig_experts,a,D2,int,42,,,243,1
+fig_experts,a,D2,unf,11,,,243,1
+fig_experts,a,D2,cant,2,,,243,1
+fig_experts,a,D2,favourable share of all answers,0.7737,,,243,1
+fig_experts,a,D3,fav,141,,,243,1
+fig_experts,a,D3,int,84,,,243,1
+fig_experts,a,D3,unf,9,,,243,1
+fig_experts,a,D3,cant,9,,,243,1
+fig_experts,a,D3,favourable share of all answers,0.5802,,,243,1
+fig_experts,a,T1,fav,10,,,20,1
+fig_experts,a,T1,int,10,,,20,1
+fig_experts,a,T1,unf,0,,,20,1
+fig_experts,a,T1,cant,0,,,20,1
+fig_experts,a,T1,favourable share of all answers,0.5,,,20,1
+fig_experts,a,T2,fav,17,,,20,1
+fig_experts,a,T2,int,0,,,20,1
+fig_experts,a,T2,unf,3,,,20,1
+fig_experts,a,T2,cant,0,,,20,1
+fig_experts,a,T2,favourable share of all answers,0.85,,,20,1
+fig_experts,a,B1,fav,141,,,160,1
+fig_experts,a,B1,int,14,,,160,1
+fig_experts,a,B1,unf,1,,,160,1
+fig_experts,a,B1,cant,4,,,160,1
+fig_experts,a,B1,favourable share of all answers,0.8812,,,160,1
+fig_experts,a,B2,fav,118,,,160,1
+fig_experts,a,B2,int,17,,,160,1
+fig_experts,a,B2,unf,18,,,160,1
+fig_experts,a,B2,cant,7,,,160,1
+fig_experts,a,B2,favourable share of all answers,0.7375,,,160,1
+fig_experts,b,whole paper,expert,0.7246,,,413,1
+fig_experts,b,whole paper,judge,0.5358,,,413,1
+fig_experts,b,whole paper,kappa,0.4029,0.1037,0.6521,413,1
+fig_experts,b,whole paper,pearson,0.4836,0.1281,0.764,413,0
+fig_experts,b,whole paper,diff,0.1888,0.0773,0.3259,413,0
+fig_experts,b,whole paper,raters,18,,,413,0
+fig_experts,b,intermediate,expert,0.8969,,,235,1
+fig_experts,b,intermediate,judge,0.7216,,,235,1
+fig_experts,b,intermediate,kappa,0.3065,0.0945,0.4931,235,1
+fig_experts,b,intermediate,pearson,0.4614,0.1916,0.65,235,0
+fig_experts,b,intermediate,diff,0.1753,0.1215,0.24,235,0
+fig_experts,b,intermediate,raters,17,,,235,0
+fig_experts,b,single step,expert,0.9547,,,135,1
+fig_experts,b,single step,judge,0.9673,,,135,1
+fig_experts,b,single step,kappa,-0.0334,-0.0547,0.0,135,1
+fig_experts,b,single step,pearson,0.0666,-0.0304,0.205,135,0
+fig_experts,b,single step,diff,-0.0126,-0.0272,0.0025,135,0
+fig_experts,b,single step,raters,17,,,135,0
+fig_experts,b,all,expert,0.816,,,783,1
+fig_experts,b,all,judge,0.6659,,,783,1
+fig_experts,b,all,kappa,0.4701,0.2078,0.6797,783,1
+fig_experts,b,all,pearson,0.5405,0.2668,0.7571,783,0
+fig_experts,b,all,diff,0.15,0.0767,0.2321,783,0
+fig_experts,b,all,raters,18,,,783,0
+fig_experts,b,all without constant raters,expert,0.7842,,,646,1
+fig_experts,b,all without constant raters,judge,0.6636,,,646,1
+fig_experts,b,all without constant raters,kappa,0.5505,0.2735,0.7344,646,1
+fig_experts,b,all without constant raters,pearson,0.6058,0.3146,0.8002,646,0
+fig_experts,b,all without constant raters,diff,0.1206,0.0516,0.2156,646,0
+fig_experts,b,all without constant raters,raters,15,,,646,0
+fig_experts,c,judge band 0-0.1,author band 0-0.1,13,,,,1
+fig_experts,c,judge band 0-0.1,author band 0.1-0.35,0,,,,1
+fig_experts,c,judge band 0-0.1,author band 0.35-0.65,0,,,,1
+fig_experts,c,judge band 0-0.1,author band 0.65-0.9,0,,,,1
+fig_experts,c,judge band 0-0.1,author band 0.9-1.0,11,,,,1
+fig_experts,c,judge band 0.1-0.35,author band 0-0.1,45,,,,1
+fig_experts,c,judge band 0.1-0.35,author band 0.1-0.35,17,,,,1
+fig_experts,c,judge band 0.1-0.35,author band 0.35-0.65,16,,,,1
+fig_experts,c,judge band 0.1-0.35,author band 0.65-0.9,6,,,,1
+fig_experts,c,judge band 0.1-0.35,author band 0.9-1.0,57,,,,1
+fig_experts,c,judge band 0.35-0.65,author band 0-0.1,4,,,,1
+fig_experts,c,judge band 0.35-0.65,author band 0.1-0.35,7,,,,1
+fig_experts,c,judge band 0.35-0.65,author band 0.35-0.65,12,,,,1
+fig_experts,c,judge band 0.35-0.65,author band 0.65-0.9,23,,,,1
+fig_experts,c,judge band 0.35-0.65,author band 0.9-1.0,82,,,,1
+fig_experts,c,judge band 0.65-0.9,author band 0-0.1,4,,,,1
+fig_experts,c,judge band 0.65-0.9,author band 0.1-0.35,4,,,,1
+fig_experts,c,judge band 0.65-0.9,author band 0.35-0.65,10,,,,1
+fig_experts,c,judge band 0.65-0.9,author band 0.65-0.9,27,,,,1
+fig_experts,c,judge band 0.65-0.9,author band 0.9-1.0,168,,,,1
+fig_experts,c,judge band 0.9-1.0,author band 0-0.1,0,,,,1
+fig_experts,c,judge band 0.9-1.0,author band 0.1-0.35,0,,,,1
+fig_experts,c,judge band 0.9-1.0,author band 0.35-0.65,2,,,,1
+fig_experts,c,judge band 0.9-1.0,author band 0.65-0.9,19,,,,1
+fig_experts,c,judge band 0.9-1.0,author band 0.9-1.0,256,,,,1
+fig_experts,c,all,pairs with the author's band higher,363,,,783,0
+fig_experts,c,all,pairs in the same band,325,,,783,0
+fig_experts,c,all,pairs with the judge's band higher,95,,,783,0
+fig_experts,d,opus,judge mean on whole-paper answers,0.6154,,,105,1
+fig_experts,d,opus,author mean on whole-paper answers,0.8329,,,105,1
+fig_experts,d,gpt-6-astra,judge mean on whole-paper answers,0.5346,,,103,1
+fig_experts,d,gpt-6-astra,author mean on whole-paper answers,0.7544,,,103,1
+fig_experts,d,gpt-5.6-sol,judge mean on whole-paper answers,0.5154,,,100,1
+fig_experts,d,gpt-5.6-sol,author mean on whole-paper answers,0.663,,,100,1
+fig_experts,d,sonnet,judge mean on whole-paper answers,0.4768,,,105,1
+fig_experts,d,sonnet,author mean on whole-paper answers,0.6457,,,105,1
+fig_experts,e,missing_result,reduced scores with this reason,43,,,108,1
+fig_experts,e,missing_derivation,reduced scores with this reason,25,,,108,1
+fig_experts,e,alt_route,reduced scores with this reason,22,,,108,1
+fig_experts,e,wrong,reduced scores with this reason,11,,,108,1
+fig_experts,e,objection,reduced scores with this reason,6,,,108,1
+fig_experts,e,different_problem,reduced scores with this reason,1,,,108,1
+fig_experts,e,missing_result + missing_derivation,share of reduced scores,0.6296,,,108,1
+fig_experts,e,wrong,share of reduced scores,0.1019,,,108,1
+fig_experts,f,rater 1 (by spread),author sd,0.4441,,,45,1
+fig_experts,f,rater 1 (by spread),pearson r with judge,0.9296,,,45,1
+fig_experts,f,rater 2 (by spread),author sd,0.4382,,,45,1
+fig_experts,f,rater 2 (by spread),pearson r with judge,0.8871,,,45,1
+fig_experts,f,rater 3 (by spread),author sd,0.4029,,,46,1
+fig_experts,f,rater 3 (by spread),pearson r with judge,0.8311,,,46,1
+fig_experts,f,rater 4 (by spread),author sd,0.3668,,,18,1
+fig_experts,f,rater 4 (by spread),pearson r with judge,0.3116,,,18,1
+fig_experts,f,rater 5 (by spread),author sd,0.3424,,,45,1
+fig_experts,f,rater 5 (by spread),pearson r with judge,0.5863,,,45,1
+fig_experts,f,rater 6 (by spread),author sd,0.3392,,,47,1
+fig_experts,f,rater 6 (by spread),pearson r with judge,0.5147,,,47,1
+fig_experts,f,rater 7 (by spread),author sd,0.2638,,,46,1
+fig_experts,f,rater 7 (by spread),pearson r with judge,0.8118,,,46,1
+fig_experts,f,rater 8 (by spread),author sd,0.2429,,,46,1
+fig_experts,f,rater 8 (by spread),pearson r with judge,0.7327,,,46,1
+fig_experts,f,rater 9 (by spread),author sd,0.157,,,47,1
+fig_experts,f,rater 9 (by spread),pearson r with judge,0.088,,,47,1
+fig_experts,f,rater 10 (by spread),author sd,0.1398,,,29,1
+fig_experts,f,rater 10 (by spread),pearson r with judge,0.3075,,,29,1
+fig_experts,f,rater 11 (by spread),author sd,0.0544,,,45,1
+fig_experts,f,rater 11 (by spread),pearson r with judge,0.1883,,,45,1
+fig_experts,f,rater 12 (by spread),author sd,0.0423,,,46,1
+fig_experts,f,rater 12 (by spread),pearson r with judge,0.0855,,,46,1
+fig_experts,f,rater 13 (by spread),author sd,0.0419,,,47,1
+fig_experts,f,rater 13 (by spread),pearson r with judge,0.0451,,,47,1
+fig_experts,f,rater 14 (by spread),author sd,0.0286,,,48,1
+fig_experts,f,rater 14 (by spread),pearson r with judge,-0.2398,,,48,1
+fig_experts,f,rater 15 (by spread),author sd,0.0219,,,46,1
+fig_experts,f,rater 15 (by spread),pearson r with judge,0.1536,,,46,1
+fig_experts,f,rater 16 (by spread),author sd,0.0,,,46,1
+fig_experts,f,rater 16 (by spread),pearson r with judge,,,,46,1
+fig_experts,f,rater 16 (by spread),the one score given,0.95,,,46,1
+fig_experts,f,rater 17 (by spread),author sd,0.0,,,48,1
+fig_experts,f,rater 17 (by spread),pearson r with judge,,,,48,1
+fig_experts,f,rater 17 (by spread),the one score given,0.95,,,48,1
+fig_experts,f,rater 18 (by spread),author sd,0.0,,,43,1
+fig_experts,f,rater 18 (by spread),pearson r with judge,,,,43,1
+fig_experts,f,rater 18 (by spread),the one score given,1.0,,,43,1
+fig_experts_raters,-,rater 1 (by spread),n,45,,,45,1
+fig_experts_raters,-,rater 1 (by spread),expert,0.58,,,45,1
+fig_experts_raters,-,rater 1 (by spread),judge,0.5469,,,45,1
+fig_experts_raters,-,rater 1 (by spread),sd,0.4441,,,45,1
+fig_experts_raters,-,rater 1 (by spread),r,0.9296,,,45,1
+fig_experts_raters,-,rater 2 (by spread),n,45,,,45,1
+fig_experts_raters,-,rater 2 (by spread),expert,0.4122,,,45,1
+fig_experts_raters,-,rater 2 (by spread),judge,0.442,,,45,1
+fig_experts_raters,-,rater 2 (by spread),sd,0.4382,,,45,1
+fig_experts_raters,-,rater 2 (by spread),r,0.8871,,,45,1
+fig_experts_raters,-,rater 3 (by spread),n,46,,,46,1
+fig_experts_raters,-,rater 3 (by spread),expert,0.6174,,,46,1
+fig_experts_raters,-,rater 3 (by spread),judge,0.5133,,,46,1
+fig_experts_raters,-,rater 3 (by spread),sd,0.4029,,,46,1
+fig_experts_raters,-,rater 3 (by spread),r,0.8311,,,46,1
+fig_experts_raters,-,rater 4 (by spread),n,18,,,18,1
+fig_experts_raters,-,rater 4 (by spread),expert,0.4583,,,18,1
+fig_experts_raters,-,rater 4 (by spread),judge,0.2494,,,18,1
+fig_experts_raters,-,rater 4 (by spread),sd,0.3668,,,18,1
+fig_experts_raters,-,rater 4 (by spread),r,0.3116,,,18,1
+fig_experts_raters,-,rater 5 (by spread),n,45,,,45,1
+fig_experts_raters,-,rater 5 (by spread),expert,0.7167,,,45,1
+fig_experts_raters,-,rater 5 (by spread),judge,0.8089,,,45,1
+fig_experts_raters,-,rater 5 (by spread),sd,0.3424,,,45,1
+fig_experts_raters,-,rater 5 (by spread),r,0.5863,,,45,1
+fig_experts_raters,-,rater 6 (by spread),n,47,,,47,1
+fig_experts_raters,-,rater 6 (by spread),expert,0.7138,,,47,1
+fig_experts_raters,-,rater 6 (by spread),judge,0.5904,,,47,1
+fig_experts_raters,-,rater 6 (by spread),sd,0.3392,,,47,1
+fig_experts_raters,-,rater 6 (by spread),r,0.5147,,,47,1
+fig_experts_raters,-,rater 7 (by spread),n,46,,,46,1
+fig_experts_raters,-,rater 7 (by spread),expert,0.8413,,,46,1
+fig_experts_raters,-,rater 7 (by spread),judge,0.7052,,,46,1
+fig_experts_raters,-,rater 7 (by spread),sd,0.2638,,,46,1
+fig_experts_raters,-,rater 7 (by spread),r,0.8118,,,46,1
+fig_experts_raters,-,rater 8 (by spread),n,46,,,46,1
+fig_experts_raters,-,rater 8 (by spread),expert,0.7576,,,46,1
+fig_experts_raters,-,rater 8 (by spread),judge,0.7141,,,46,1
+fig_experts_raters,-,rater 8 (by spread),sd,0.2429,,,46,1
+fig_experts_raters,-,rater 8 (by spread),r,0.7327,,,46,1
+fig_experts_raters,-,rater 9 (by spread),n,47,,,47,1
+fig_experts_raters,-,rater 9 (by spread),expert,0.8638,,,47,1
+fig_experts_raters,-,rater 9 (by spread),judge,0.796,,,47,1
+fig_experts_raters,-,rater 9 (by spread),sd,0.157,,,47,1
+fig_experts_raters,-,rater 9 (by spread),r,0.088,,,47,1
+fig_experts_raters,-,rater 10 (by spread),n,29,,,29,1
+fig_experts_raters,-,rater 10 (by spread),expert,0.8672,,,29,1
+fig_experts_raters,-,rater 10 (by spread),judge,0.7731,,,29,1
+fig_experts_raters,-,rater 10 (by spread),sd,0.1398,,,29,1
+fig_experts_raters,-,rater 10 (by spread),r,0.3075,,,29,1
+fig_experts_raters,-,rater 11 (by spread),n,45,,,45,1
+fig_experts_raters,-,rater 11 (by spread),expert,0.9267,,,45,1
+fig_experts_raters,-,rater 11 (by spread),judge,0.8211,,,45,1
+fig_experts_raters,-,rater 11 (by spread),sd,0.0544,,,45,1
+fig_experts_raters,-,rater 11 (by spread),r,0.1883,,,45,1
+fig_experts_raters,-,rater 12 (by spread),n,46,,,46,1
+fig_experts_raters,-,rater 12 (by spread),expert,0.937,,,46,1
+fig_experts_raters,-,rater 12 (by spread),judge,0.8813,,,46,1
+fig_experts_raters,-,rater 12 (by spread),sd,0.0423,,,46,1
+fig_experts_raters,-,rater 12 (by spread),r,0.0855,,,46,1
+fig_experts_raters,-,rater 13 (by spread),n,47,,,47,1
+fig_experts_raters,-,rater 13 (by spread),expert,0.9372,,,47,1
+fig_experts_raters,-,rater 13 (by spread),judge,0.6909,,,47,1
+fig_experts_raters,-,rater 13 (by spread),sd,0.0419,,,47,1
+fig_experts_raters,-,rater 13 (by spread),r,0.0451,,,47,1
+fig_experts_raters,-,rater 14 (by spread),n,48,,,48,1
+fig_experts_raters,-,rater 14 (by spread),expert,0.9958,,,48,1
+fig_experts_raters,-,rater 14 (by spread),judge,0.4021,,,48,1
+fig_experts_raters,-,rater 14 (by spread),sd,0.0286,,,48,1
+fig_experts_raters,-,rater 14 (by spread),r,-0.2398,,,48,1
+fig_experts_raters,-,rater 15 (by spread),n,46,,,46,1
+fig_experts_raters,-,rater 15 (by spread),expert,0.9467,,,46,1
+fig_experts_raters,-,rater 15 (by spread),judge,0.8167,,,46,1
+fig_experts_raters,-,rater 15 (by spread),sd,0.0219,,,46,1
+fig_experts_raters,-,rater 15 (by spread),r,0.1536,,,46,1
+fig_experts_raters,-,rater 16 (by spread),n,46,,,46,1
+fig_experts_raters,-,rater 16 (by spread),expert,0.95,,,46,1
+fig_experts_raters,-,rater 16 (by spread),judge,0.7987,,,46,1
+fig_experts_raters,-,rater 16 (by spread),sd,0.0,,,46,1
+fig_experts_raters,-,rater 16 (by spread),r,,,,46,1
+fig_experts_raters,-,rater 17 (by spread),n,48,,,48,1
+fig_experts_raters,-,rater 17 (by spread),expert,0.95,,,48,1
+fig_experts_raters,-,rater 17 (by spread),judge,0.4308,,,48,1
+fig_experts_raters,-,rater 17 (by spread),sd,0.0,,,48,1
+fig_experts_raters,-,rater 17 (by spread),r,,,,48,1
+fig_experts_raters,-,rater 18 (by spread),n,43,,,43,1
+fig_experts_raters,-,rater 18 (by spread),expert,1.0,,,43,1
+fig_experts_raters,-,rater 18 (by spread),judge,0.8212,,,43,1
+fig_experts_raters,-,rater 18 (by spread),sd,0.0,,,43,1
+fig_experts_raters,-,rater 18 (by spread),r,,,,43,1

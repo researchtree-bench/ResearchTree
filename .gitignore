@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+dist/
+build/
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Secrets and local settings
+.env
+.env.*
+
+# Outputs of the analysis scripts and of evaluation runs
+results/
+figures/
+runs/
+
+# Editors and OS
+.DS_Store
+.vscode/
+.idea/

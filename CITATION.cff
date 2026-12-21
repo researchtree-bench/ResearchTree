@@ -1,0 +1,119 @@
+cff-version: 1.2.0
+message: "If you use ResearchTree, please cite the paper below."
+title: "ResearchTree: Measuring the Research Horizon of Language Models"
+type: software
+url: "https://researchtree.online"
+repository-code: "https://github.com/researchtree-bench/ResearchTree"
+license: Apache-2.0
+authors:
+  - family-names: Zhang
+    given-names: Zechen
+  - family-names: Ding
+    given-names: Yikun
+  - family-names: Wang
+    given-names: Junkai
+  - family-names: Dersy
+    given-names: Aurélien
+  - family-names: Akimoto
+    given-names: Takuma
+  - family-names: Apers
+    given-names: Fien
+  - family-names: Azgor
+    given-names: Sk Ruhul
+  - family-names: Crisanti
+    given-names: Andrea
+  - family-names: Ertugrul
+    given-names: Emine
+  - family-names: Hong
+    given-names: Zhen-Mu
+  - family-names: Koide
+    given-names: Tomoi
+  - family-names: Lanzinger
+    given-names: Matthias
+  - family-names: Li
+    given-names: Yao
+  - family-names: Nieto García
+    given-names: Juan Miguel
+  - family-names: Paoluzzi
+    given-names: Matteo
+  - family-names: Sandev
+    given-names: Trifce
+  - family-names: Tu
+    given-names: Zhanchun
+  - family-names: Vinciguerra
+    given-names: Antoine
+  - family-names: Wei
+    given-names: Pengcheng
+  - family-names: Wu
+    given-names: Kewen
+  - family-names: Ye
+    given-names: Yilin
+  - family-names: Zheng
+    given-names: Xin
+  - family-names: Zhong
+    given-names: Yan
+  - family-names: Zhou
+    given-names: Hong
+  - family-names: Wang
+    given-names: Dianzhuo
+  - family-names: Schwartz
+    given-names: Matthew D.
+preferred-citation:
+  type: article
+  title: "ResearchTree: Measuring the Research Horizon of Language Models"
+  year: 2026
+  journal: "arXiv preprint arXiv:XXXX.XXXXX"
+  url: "https://researchtree.online"
+  authors:
+    - family-names: Zhang
+      given-names: Zechen
+    - family-names: Ding
+      given-names: Yikun
+    - family-names: Wang
+      given-names: Junkai
+    - family-names: Dersy
+      given-names: Aurélien
+    - family-names: Akimoto
+      given-names: Takuma
+    - family-names: Apers
+      given-names: Fien
+    - family-names: Azgor
+      given-names: Sk Ruhul
+    - family-names: Crisanti
+      given-names: Andrea
+    - family-names: Ertugrul
+      given-names: Emine
+    - family-names: Hong
+      given-names: Zhen-Mu
+    - family-names: Koide
+      given-names: Tomoi
+    - family-names: Lanzinger
+      given-names: Matthias
+    - family-names: Li
+      given-names: Yao
+    - family-names: Nieto García
+      given-names: Juan Miguel
+    - family-names: Paoluzzi
+      given-names: Matteo
+    - family-names: Sandev
+      given-names: Trifce
+    - family-names: Tu
+      given-names: Zhanchun
+    - family-names: Vinciguerra
+      given-names: Antoine
+    - family-names: Wei
+      given-names: Pengcheng
+    - family-names: Wu
+      given-names: Kewen
+    - family-names: Ye
+      given-names: Yilin
+    - family-names: Zheng
+      given-names: Xin
+    - family-names: Zhong
+      given-names: Yan
+    - family-names: Zhou
+      given-names: Hong
+    - family-names: Wang
+      given-names: Dianzhuo
+    - family-names: Schwartz
+      given-names: Matthew D.
