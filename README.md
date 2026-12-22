@@ -7,7 +7,7 @@
   <a href="https://researchtree.online"><img src="https://img.shields.io/badge/Website-researchtree.online-2F7F86" alt="Website"></a>
   <a href="#video"><img src="https://img.shields.io/badge/Video-English%20%C2%B7%20%E4%B8%AD%E6%96%87-193d80" alt="Video"></a>
   <a href="https://huggingface.co/datasets/ResearchTree/ResearchTree"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20Dataset-ResearchTree-yellow" alt="Dataset"></a>
-  <a href="https://discord.gg/XxUqeHSp8"><img src="https://img.shields.io/badge/Discord-5865F2?logo=discord&logoColor=white" alt="Discord"></a>
+  <a href="https://discord.gg/Yx5c9HjupA"><img src="https://img.shields.io/badge/Discord-5865F2?logo=discord&logoColor=white" alt="Discord"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache_2.0-blue.svg" alt="License"></a>
 </p>
 
@@ -258,4 +258,4 @@ blinded model answers.
 Code and data are released under the [Apache License 2.0](LICENSE). Corresponding authors: Zechen Zhang
 (zechen_zhang@g.harvard.edu), Dianzhuo Wang (johnwang@g.harvard.edu) and Matthew D. Schwartz
 (schwartz@g.harvard.edu). To propose a paper, contribute a tree or submit a model, see [CONTRIBUTING.md](CONTRIBUTING.md)
-and [researchtree.online](https://researchtree.online). Questions and discussion are welcome on [Discord](https://discord.gg/XxUqeHSp8).
+and [researchtree.online](https://researchtree.online). Questions and discussion are welcome on [Discord](https://discord.gg/Yx5c9HjupA).

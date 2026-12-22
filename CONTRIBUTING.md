@@ -2,7 +2,7 @@
 
 ResearchTree is a dynamic benchmark: it grows by adding papers, trees and model evaluations. The project
 page, https://researchtree.online, has the current leaderboard, the interactive trees and the contact form. Questions
-and discussion are welcome on the [Discord server](https://discord.gg/XxUqeHSp8).
+and discussion are welcome on the [Discord server](https://discord.gg/Yx5c9HjupA).
 
 ## Propose a paper
 
