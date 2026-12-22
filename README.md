@@ -1,8 +1,11 @@
-<h1 align="center">ResearchTree</h1>
+<p align="center">
+  <a href="https://researchtree.online/#video"><img src="assets/banner.gif" width="100%" alt="ResearchTree: how well can AI do research, from a single step to a whole paper?"></a>
+</p>
 <p align="center"><b>Measuring the research horizon of language models</b></p>
 <p align="center">
   <a href="https://arxiv.org/abs/XXXX.XXXXX"><img src="https://img.shields.io/badge/arXiv-XXXX.XXXXX-b31b1b.svg" alt="Paper"></a>
   <a href="https://researchtree.online"><img src="https://img.shields.io/badge/Website-researchtree.online-2F7F86" alt="Website"></a>
+  <a href="#video"><img src="https://img.shields.io/badge/Video-English%20%C2%B7%20%E4%B8%AD%E6%96%87-193d80" alt="Video"></a>
   <a href="https://huggingface.co/datasets/ResearchTree/ResearchTree"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20Dataset-ResearchTree-yellow" alt="Dataset"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache_2.0-blue.svg" alt="License"></a>
 </p>
@@ -52,22 +55,39 @@ statistical mechanics and high-energy theory), 2,065 problems, ten models from t
   solutions correct; they score somewhat higher than the judge and agree with it on the model ranking, the drop from
   steps to whole papers and omission as the main cause of lost credit.
 
-| Model | Released | Whole paper $R_\mathrm{root}$ | Steps $R_\mathrm{full}$ | Horizon $H_{50}$ [95% CI] | Deficit $D$ [95% CI] |
+| Model | Released | Whole paper $R_\mathrm{root}$ | Steps $R_\mathrm{full}$ | Horizon $H_{50}$ [95%&nbsp;CI] | Deficit $D$ [95%&nbsp;CI] |
 |---|---:|---:|---:|---:|---:|
-| Claude Opus 5.5 | 2026-09 | 0.60 | 0.97 | 32.2 [23.1, 47.6] | 0.12 [0.10, 0.13] |
+| Claude&nbsp;Opus&nbsp;5.5 | 2026-09 | 0.60 | 0.97 | 32.2 [23.1, 47.6] | 0.12 [0.10, 0.13] |
 | GPT-6 Astra | 2026-09 | 0.52 | 0.97 | 25.1 [19.5, 32.7] | 0.13 [0.12, 0.15] |
 | GPT-5.6 Sol | 2026-07 | 0.50 | 0.97 | 20.1 [16.1, 25.4] | 0.15 [0.13, 0.16] |
-| Claude Sonnet 5 | 2026-06 | 0.46 | 0.96 | 16.5 [13.0, 21.7] | 0.17 [0.15, 0.19] |
+| Claude&nbsp;Sonnet&nbsp;5 | 2026-06 | 0.46 | 0.96 | 16.5 [13.0, 21.7] | 0.17 [0.15, 0.19] |
 | GPT-5.6 Luna | 2026-07 | 0.46 | 0.96 | 16.7 [13.5, 21.4] | 0.17 [0.15, 0.18] |
 | GPT-5.6 Terra | 2026-07 | 0.44 | 0.96 | 15.8 [12.7, 19.5] | 0.17 [0.16, 0.19] |
 | GPT-5 | 2025-08 | 0.36 | 0.93 | 10.2 [8.4, 12.6] | 0.24 [0.22, 0.27] |
 | GPT-5 mini | 2025-08 | 0.34 | 0.92 | 9.6 [7.9, 11.9] | 0.25 [0.22, 0.27] |
-| Claude Haiku 4.5 | 2025-10 | 0.25 | 0.76 | 4.0 [3.5, 4.7] | 0.42 [0.39, 0.45] |
+| Claude&nbsp;Haiku&nbsp;4.5 | 2025-10 | 0.25 | 0.76 | 4.0 [3.5, 4.7] | 0.42 [0.39, 0.45] |
 | GPT-5 nano | 2025-08 | 0.13 | 0.47 | 0.8 [0.6, 1.0] | 0.65 [0.62, 0.69] |
 
 Means over the 40 papers; intervals from resampling papers. Every number in this table is recomputed from the released
 files by `python analysis/measure.py`. Each model ran in its lab's agent harness (Claude Code for Claude models, Codex for
 OpenAI models at high reasoning effort) with a Python sandbox and no web search; Claude Sonnet 5 judged all answers.
+The [website](https://researchtree.online/#explore) lets you explore example trees and compare the models node by node.
+
+## Video
+
+A seven-minute walk through the method, the two measurements, the authors' check and Curriculum RL, in English and in
+Mandarin, with subtitles.
+
+<table>
+  <tr>
+    <td width="50%"><a href="https://researchtree.online/#video"><img src="assets/video_en.jpg" alt="Watch the video in English (7:19)"></a></td>
+    <td width="50%"><a href="https://researchtree.online/?lang=zh#video"><img src="assets/video_zh.jpg" alt="观看中文视频（7:50）"></a></td>
+  </tr>
+  <tr>
+    <td align="center"><b>English</b> · 7:19 · <a href="https://github.com/researchtree-bench/ResearchTree/releases/download/v1.0.0/researchtree_video_en.mp4">MP4</a> · <a href="https://github.com/researchtree-bench/ResearchTree/releases/download/v1.0.0/researchtree_video_en.vtt">subtitles</a></td>
+    <td align="center"><b>中文</b> · 7:50 · <a href="https://github.com/researchtree-bench/ResearchTree/releases/download/v1.0.0/researchtree_video_zh.mp4">MP4</a> · <a href="https://github.com/researchtree-bench/ResearchTree/releases/download/v1.0.0/researchtree_video_zh.vtt">字幕</a></td>
+  </tr>
+</table>
 
 ## What is in this repository
 
@@ -93,7 +113,7 @@ OpenAI models at high reasoning effort) with a Python sandbox and no web search;
 │   ├── evaluation/                API-based judge with the same rubric
 │   └── arxiv_fetcher.py, paper_filter.py, pdf_converter.py    finding and converting new papers
 ├── tests/                         data consistency, headline numbers, run tooling
-└── assets/fig_hero.png
+└── assets/                        hero figure, banner, video thumbnails and logo
 ```
 
 The workflows in `workflows/` are the scripts that produced the paper's trees, answers and judgments, with their prompts
