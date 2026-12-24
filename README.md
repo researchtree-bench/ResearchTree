@@ -242,14 +242,14 @@ from them, not the papers' text.
 ```bibtex
 @article{zhang2026researchtree,
   title   = {ResearchTree: Measuring the Research Horizon of Language Models},
-  author  = {Zhang, Zechen and Ding, Yikun and Wang, Junkai and Hong, Junyuan and Peng, Jingjia and Dersy, Aur{\'e}lien and Akimoto, Takuma and Apers, Fien and Azgor, Sk Ruhul and Crisanti, Andrea and Ertugrul, Emine and Hong, Zhen-Mu and Koide, Tomoi and Lanzinger, Matthias and Li, Yao and Nieto Garc{\'i}a, Juan Miguel and Paoluzzi, Matteo and Sandev, Trifce and Tu, Zhanchun and Vinciguerra, Antoine and Wei, Pengcheng and Wu, Kewen and Ye, Yilin and Zheng, Xin and Zhong, Yan and Zhou, Hong and Wang, Dianzhuo and Schwartz, Matthew D.},
+  author  = {Zhang, Zechen and Ding, Yikun and Wang, Junkai and Hong, Junyuan and Guo, Jinen and Peng, Jingjia and Dersy, Aur{\'e}lien and Akimoto, Takuma and Apers, Fien and Azgor, Sk Ruhul and Crisanti, Andrea and Ertugrul, Emine and Hong, Zhen-Mu and Koide, Tomoi and Lanzinger, Matthias and Li, Yao and Nieto Garc{\'i}a, Juan Miguel and Paoluzzi, Matteo and Sandev, Trifce and Tu, Zhanchun and Vinciguerra, Antoine and Wei, Pengcheng and Wu, Kewen and Ye, Yilin and Zheng, Xin and Zhong, Yan and Zhou, Hong and Wang, Dianzhuo and Schwartz, Matthew D.},
   journal = {arXiv preprint arXiv:2612.39702},
   year    = {2026},
   url     = {https://researchtree.online}
 }
 ```
 
-Core team and advisors: Zechen Zhang, Yikun Ding, Junkai Wang, Junyuan Hong, Jingjia Peng, Aurélien Dersy, Dianzhuo Wang and Matthew D. Schwartz. The
+Core team and advisors: Zechen Zhang, Yikun Ding, Junkai Wang, Junyuan Hong, Jinen Guo, Jingjia Peng, Aurélien Dersy, Dianzhuo Wang and Matthew D. Schwartz. The
 twenty source-paper authors listed between them audited the trees and reference solutions of their own papers and graded
 blinded model answers.
 
