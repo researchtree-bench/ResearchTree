@@ -67,7 +67,8 @@ preferred-citation:
   type: article
   title: "ResearchTree: Measuring the Research Horizon of Language Models"
   year: 2026
-  journal: "arXiv preprint arXiv:XXXX.XXXXX"
+  journal: "arXiv preprint arXiv:2612.39702"
+  doi: "10.48550/arXiv.2612.39702"
   url: "https://researchtree.online"
   authors:
     - family-names: Zhang
@@ -78,6 +79,8 @@ preferred-citation:
       given-names: Junkai
     - family-names: Hong
       given-names: Junyuan
+    - family-names: Peng
+      given-names: Jingjia
     - family-names: Dersy
       given-names: Aurélien
     - family-names: Akimoto
