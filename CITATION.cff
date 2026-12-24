@@ -3,6 +3,7 @@ message: "If you use ResearchTree, please cite the paper below."
 title: "ResearchTree: Measuring the Research Horizon of Language Models"
 type: software
 url: "https://researchtree.online"
+doi: "10.48550/arXiv.2612.39702"
 repository-code: "https://github.com/researchtree-bench/ResearchTree"
 license: Apache-2.0
 authors:
@@ -14,6 +15,8 @@ authors:
     given-names: Junkai
   - family-names: Hong
     given-names: Junyuan
+  - family-names: Peng
+    given-names: Jingjia
   - family-names: Dersy
     given-names: Aurélien
   - family-names: Akimoto

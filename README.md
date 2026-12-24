@@ -3,7 +3,7 @@
 </p>
 <p align="center"><b>Measuring the research horizon of language models</b></p>
 <p align="center">
-  <a href="https://arxiv.org/abs/XXXX.XXXXX"><img src="https://img.shields.io/badge/arXiv-XXXX.XXXXX-b31b1b.svg" alt="Paper"></a>
+  <a href="https://arxiv.org/abs/2612.39702"><img src="https://img.shields.io/badge/arXiv-2612.39702-b31b1b.svg" alt="Paper"></a>
   <a href="https://researchtree.online"><img src="https://img.shields.io/badge/Website-researchtree.online-2F7F86" alt="Website"></a>
   <a href="#video"><img src="https://img.shields.io/badge/Video-English%20%C2%B7%20%E4%B8%AD%E6%96%87-193d80" alt="Video"></a>
   <a href="https://huggingface.co/datasets/ResearchTree/ResearchTree"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20Dataset-ResearchTree-yellow" alt="Dataset"></a>
@@ -242,14 +242,14 @@ from them, not the papers' text.
 ```bibtex
 @article{zhang2026researchtree,
   title   = {ResearchTree: Measuring the Research Horizon of Language Models},
-  author  = {Zhang, Zechen and Ding, Yikun and Wang, Junkai and Hong, Junyuan and Dersy, Aur{\'e}lien and Akimoto, Takuma and Apers, Fien and Azgor, Sk Ruhul and Crisanti, Andrea and Ertugrul, Emine and Hong, Zhen-Mu and Koide, Tomoi and Lanzinger, Matthias and Li, Yao and Nieto Garc{\'i}a, Juan Miguel and Paoluzzi, Matteo and Sandev, Trifce and Tu, Zhanchun and Vinciguerra, Antoine and Wei, Pengcheng and Wu, Kewen and Ye, Yilin and Zheng, Xin and Zhong, Yan and Zhou, Hong and Wang, Dianzhuo and Schwartz, Matthew D.},
-  journal = {arXiv preprint arXiv:XXXX.XXXXX},
+  author  = {Zhang, Zechen and Ding, Yikun and Wang, Junkai and Hong, Junyuan and Peng, Jingjia and Dersy, Aur{\'e}lien and Akimoto, Takuma and Apers, Fien and Azgor, Sk Ruhul and Crisanti, Andrea and Ertugrul, Emine and Hong, Zhen-Mu and Koide, Tomoi and Lanzinger, Matthias and Li, Yao and Nieto Garc{\'i}a, Juan Miguel and Paoluzzi, Matteo and Sandev, Trifce and Tu, Zhanchun and Vinciguerra, Antoine and Wei, Pengcheng and Wu, Kewen and Ye, Yilin and Zheng, Xin and Zhong, Yan and Zhou, Hong and Wang, Dianzhuo and Schwartz, Matthew D.},
+  journal = {arXiv preprint arXiv:2612.39702},
   year    = {2026},
   url     = {https://researchtree.online}
 }
 ```
 
-Core team and advisors: Zechen Zhang, Yikun Ding, Junkai Wang, Junyuan Hong, Aurélien Dersy, Dianzhuo Wang and Matthew D. Schwartz. The
+Core team and advisors: Zechen Zhang, Yikun Ding, Junkai Wang, Junyuan Hong, Jingjia Peng, Aurélien Dersy, Dianzhuo Wang and Matthew D. Schwartz. The
 twenty source-paper authors listed between them audited the trees and reference solutions of their own papers and graded
 blinded model answers.
 
