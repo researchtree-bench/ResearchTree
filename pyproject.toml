@@ -8,7 +8,6 @@ requires-python = ">=3.11"
 authors = [
     { name = "Zechen Zhang", email = "zechen_zhang@g.harvard.edu" },
     { name = "Dianzhuo (John) Wang", email = "johnwang@g.harvard.edu" },
-    { name = "Matthew D. Schwartz", email = "schwartz@g.harvard.edu" },
 ]
 dependencies = [
     "numpy>=1.26",

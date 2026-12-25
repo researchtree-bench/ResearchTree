@@ -19,8 +19,6 @@ authors:
     given-names: Jinen
   - family-names: Peng
     given-names: Jingjia
-  - family-names: Dersy
-    given-names: Aurélien
   - family-names: Akimoto
     given-names: Takuma
   - family-names: Apers
@@ -63,8 +61,6 @@ authors:
     given-names: Hong
   - family-names: Wang
     given-names: Dianzhuo
-  - family-names: Schwartz
-    given-names: Matthew D.
 preferred-citation:
   type: article
   title: "ResearchTree: Measuring the Research Horizon of Language Models"
@@ -85,8 +81,6 @@ preferred-citation:
       given-names: Jinen
     - family-names: Peng
       given-names: Jingjia
-    - family-names: Dersy
-      given-names: Aurélien
     - family-names: Akimoto
       given-names: Takuma
     - family-names: Apers
@@ -129,5 +123,3 @@ preferred-citation:
       given-names: Hong
     - family-names: Wang
       given-names: Dianzhuo
-    - family-names: Schwartz
-      given-names: Matthew D.
